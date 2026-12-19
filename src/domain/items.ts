@@ -32,10 +32,18 @@ export type PassiveEffect = {
   description: string;
 };
 
-export type Recharge = "sort-reset" | "long-rest" | "turn" | "none";
+export type Recharge = "short-reset" | "long-rest" | "turn" | "none";
 
 export type ItemAction = {
   name: string;
   description: string;
   recharge: Recharge;
+};
+
+export type Item = {
+  name: string;
+  type: string;
+  slot: Slot;
+  rarity: Rarity;
+  enchantment?: number;
 };
