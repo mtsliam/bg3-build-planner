@@ -31,3 +31,11 @@ export type PassiveEffect = {
   name: string;
   description: string;
 };
+
+export type Recharge = "sort-reset" | "long-rest" | "turn" | "none";
+
+export type ItemAction = {
+  name: string;
+  description: string;
+  recharge: Recharge;
+};
