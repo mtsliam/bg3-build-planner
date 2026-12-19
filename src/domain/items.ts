@@ -10,3 +10,13 @@ export type Slot =
   | "cloak"
   | "amulet"
   | "ring";
+
+export type Stat =
+  | "armour-class"
+  | "saving-throws"
+  | "strength"
+  | "dexterity"
+  | "constitution"
+  | "intelligence"
+  | "wisdom"
+  | "charisma";
