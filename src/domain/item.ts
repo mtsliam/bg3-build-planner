@@ -32,12 +32,19 @@ export type PassiveEffect = {
   description: string;
 };
 
-export type Recharge = "short-reset" | "long-rest" | "turn" | "none";
+export type Recharge = "short-rest" | "long-rest" | "turn" | "none";
 
 export type ItemAction = {
   name: string;
   description: string;
   recharge: Recharge;
+};
+
+export type WeaponStats = {
+  dice: string;
+  damageType: string;
+  hands: "one-handed" | "two-handed" | "versatile";
+  properties: string[];
 };
 
 export type Item = {
@@ -49,4 +56,5 @@ export type Item = {
   statChanges: StatChange[];
   passiveEffects: PassiveEffect[];
   actions: ItemAction[];
+  weapon?: WeaponStats;
 };
