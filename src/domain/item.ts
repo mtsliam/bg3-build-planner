@@ -32,7 +32,7 @@ export type PassiveEffect = {
   description: string;
 };
 
-export type Recharge = "short-reset" | "long-rest" | "turn" | "none";
+export type Recharge = "short-rest" | "long-rest" | "turn" | "none";
 
 export type ItemAction = {
   name: string;
