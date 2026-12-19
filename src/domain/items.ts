@@ -20,3 +20,9 @@ export type Stat =
   | "intelligence"
   | "wisdom"
   | "charisma";
+
+export type StatChange = {
+  stat: Stat;
+  mode: "add" | "set";
+  value: number;
+};
