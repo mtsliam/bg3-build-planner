@@ -26,3 +26,8 @@ export type StatChange = {
   mode: "add" | "set";
   value: number;
 };
+
+export type PassiveEffect = {
+  name: string;
+  description: string;
+};
