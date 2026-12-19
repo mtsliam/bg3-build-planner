@@ -46,4 +46,7 @@ export type Item = {
   slot: Slot;
   rarity: Rarity;
   enchantment?: number;
+  statChange: StatChange[];
+  passiveEffects: PassiveEffect[];
+  actions: ItemAction[];
 };
