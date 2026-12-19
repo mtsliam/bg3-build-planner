@@ -40,6 +40,13 @@ export type ItemAction = {
   recharge: Recharge;
 };
 
+export type WeaponStats = {
+  dice: string;
+  damageType: string;
+  hands: "one-handed" | "two-handed" | "versatile";
+  properties: string[];
+};
+
 export type Item = {
   name: string;
   type: string;
@@ -49,4 +56,5 @@ export type Item = {
   statChanges: StatChange[];
   passiveEffects: PassiveEffect[];
   actions: ItemAction[];
+  weapon?: WeaponStats;
 };
